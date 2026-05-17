@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.env
+
+# MCP / ADK
+static/cards/*.html
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
